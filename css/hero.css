@@ -68,8 +68,8 @@
     .hero-container{
         padding: 14px;
         display: flex;
-        align-items: flex-start
-;    }
+        align-items: flex-start;    
+    }
 
     .hero-container h1{
         font-size: 28px;
@@ -84,7 +84,10 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
-
+    }
     
-}
+    .hero-btn{
+    font-size: 15px;
+    }
+
 }
