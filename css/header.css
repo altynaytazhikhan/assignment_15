@@ -1,0 +1,103 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+body{
+    background-color: black;
+}
+
+header{
+    padding: 20px 0;
+}
+
+.header-container{
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav ul{
+    display: flex;
+    gap: 15px;
+}
+
+header nav ul li a{
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.logo{
+    max-width: 100%;
+    width: 90px;
+}
+
+.btn{
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    padding: 12px 24px;
+    transition: all 500ms ease;
+
+}
+
+.btn:hover{
+    background-color: orange;
+    transform: scale(0.9);
+}
+
+@media (max-width: 768px){
+    .header-container{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .navbar ul{
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .navbar ul li a{
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 360px){
+    .header-container{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: start;
+    }
+   
+    .logo {
+        width: 75px;
+        max-width: 100%;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    header nav ul li a {
+        font-size: 15px;
+    }
+
+    .btn {
+        width: 100%; 
+        text-align: center;
+        padding: 10px 20px;
+    }
+}
