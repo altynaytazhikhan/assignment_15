@@ -17,28 +17,27 @@
             <img class="logo" src="./images/trytracklogo.png" alt="Logo Try Track">
             <nav class="navbar">
                 <ul>
-                    <li><a href="#">Главная</a></li>
-                    <li><a href="#">О Нас</a></li>
-                    <li><a href="#">Ресурсы</a></li>
-                    <li><a href="#">Каталог</a></li>
-                    <li><a href="#">Контакты</a></li>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#about">О Нас</a></li>
+                    <li><a href="#benifits">Наши преимущества</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
                 </ul>
             </nav>
-            <a class="btn" href="#">Начать обучение</a>
+            <a class="btn" href="#contacts">Начать обучение</a>
         </div>
     </header>
     <main>
-        <section class="hero">
+        <section id="home" class="hero">
             <div class="hero-container">
                 <h1>Открываем двери к новым возможностям </h1>
                 <p class="description">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Consequatur, placeat similique minus sit obcaecati sint aliquam aut quidem ducimus possimus?</p>
                 <div class="btn-container">
-                    <button class="hero-btn">Начать обучение</button>
-                    <button class="hero-btn">Перейти к курсам</button>
+                    <button class="hero-btn" onclick="location.href='#about'">Подробнее</button>
+                    <button class="hero-btn" onclick="location.href='#contacts'">Начать обучение</button>
                 </div> 
             </div>
         </section>
-        <section class="about">
+        <section id="about" class="about">
             <div class="about-container">
                 <div class="right-container">
                     <h2>О нас</h2>
@@ -50,7 +49,7 @@
                 </div>
             </div>
         </section>
-        <section class="card-section">
+        <section id="benifits" class="card-section">
             <div class="card-container">
                 <h2>Наши преимущества</h2>
                 <div class="cards">
@@ -71,7 +70,7 @@
                 </div>
             </div>
         </section>
-        <section class="form-section">
+        <section id="contacts" class="form-section">
             <div class="form-container">
                 <div class="form-block">
                     <h2>Оставьте заявку</h2>
@@ -94,11 +93,10 @@
         <img class="logo" src="./images/trytracklogo.png" alt="Logo Try Track">
         <nav>
             <ul>
-                <li><a href="#">Главная</a></li>
-                <li><a href="#">О Нас</a></li>
-                <li><a href="#">Ресурсы</a></li>
-                <li><a href="#">Каталог</a></li>
-                <li><a href="#">Контакты</a></li>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#about">О Нас</a></li>
+                <li><a href="#benifits">Наши преимущества</a></li>
+                <li><a href="#contacts">Контакты</a></li>
             </ul>
         </nav>
         <p class="copyright">© 2026 Trytrak. Все права защищены.</p>
